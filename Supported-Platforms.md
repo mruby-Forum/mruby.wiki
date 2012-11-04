@@ -69,7 +69,7 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
   <tr>
   <td>3e1dd77b</td>
   <td>OpenSUSE 12.2</td>
-  <td>GCC4.7</td>
+  <td>GCC 4.7</td>
   <td>YES</td>
   </tr>
 </table>
