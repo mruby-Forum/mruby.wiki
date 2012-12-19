@@ -32,4 +32,4 @@
 
 ## Hobby
 
-* [mysql-mruby](https://github.com/mattn/mysql-mruby) embeded mruby into mysql by [mattn]
+* [mysql-mruby](https://github.com/mattn/mysql-mruby) embeded mruby into mysql by [mattn](https://github.com/mattn)
