@@ -29,3 +29,7 @@
 * [php-mruby](https://github.com/chobie/php-mruby) Wow, this php performs mruby! by [chobie](https://github.com/chobie)
 * [mRuby](https://github.com/tokuhirom/mRuby.pm) mruby binding for perl5 by [tokuhirom](https://github.com/tokuhirom)
 * [mruby-on-Lua](https://github.com/matsumoto-r/mruby-on-Lua) mruby on Lua by [matsumoto_r](https://github.com/matsumoto-r)
+
+## Hobby
+
+* [mysql-mruby](https://github.com/mattn/mysql-mruby) embeded mruby into mysql by [mattn]
