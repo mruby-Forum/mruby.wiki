@@ -55,4 +55,4 @@
 
 ## Hacks
 
-* [Watching bidet toilet seat, and tweet](http://eleclog.quitsq.com/2013/01/toilet-tweet-bot.html)
+* [Watching bidet toilet seat, and tweet](http://eleclog.quitsq.com/2013/01/toilet-tweet-bot.html) (in japanese)
