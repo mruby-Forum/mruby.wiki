@@ -30,7 +30,7 @@
 * [mruby-iconv](https://github.com/mattn/mruby-iconv) libiconv interface by [mattn](https://github.com/mattn)
 * [mruby-sleep](https://github.com/matsumoto-r/mruby-sleep) sleep binding by [matsumoto_r](https://github.com/matsumoto-r)
 * [mruby-env](https://github.com/iij/mruby-env) ENV class implementation by [iij](https://github.com/iij)
-
+* [mruby-msagent](https://github.com/mattn/mruby-msagent) Microsoft Agent by [mattn](https://github.com/mattn)
 
 ## Web Interfaces
 
