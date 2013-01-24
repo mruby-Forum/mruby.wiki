@@ -6,6 +6,8 @@
 
 * [mruby-aws-s3](https://github.com/iij/mruby-aws-s3) Client library for Amazon's Simple Storage Service's REST API by [iij](https://github.com/iij/mruby-aws-s3)
 * [mruby-base64](https://github.com/mattn/mruby-base64) base64 encode/decode function by [mattn](https://github.com/mattn)
+* [mruby-cfunc](https://github.com/mobiruby/mruby-cfunc) libffi binding by [masuidrive](https://github.com/masuidrive)
+* [mruby-cocoa](https://github.com/mobiruby/mruby-cocoa) Cocoa binding by [masuidrive](https://github.com/masuidrive)
 * [mruby-cgroup](https://github.com/matsumoto-r/mruby-cgroup) cgroups binding by [matsumoto_r](https://github.com/matsumoto-r)
 * [mruby-core-ext](https://github.com/skandhas/mruby-core-ext) mruby core extensions by [skandhas](https://github.com/skandhas)
 * [mruby-curl](https://github.com/mattn/mruby-curl) [libcurl](http://curl.haxx.se/) binding by [mattn](https://github.com/mattn)
