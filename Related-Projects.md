@@ -3,7 +3,7 @@
 * [mgem](https://github.com/bovi/mgem) library manager for mruby by [bovi](https://github.com/bovi)
 
 ## Library bindings
-
+* [mruby-audite](https://github.com/georgi/mruby-audite) Portable mp3 player based on mpg123 and portaudio by [georgi](https://github.com/georgi)
 * [mruby-aws-s3](https://github.com/iij/mruby-aws-s3) Client library for Amazon's Simple Storage Service's REST API by [iij](https://github.com/iij/mruby-aws-s3)
 * [mruby-base64](https://github.com/mattn/mruby-base64) base64 encode/decode function by [mattn](https://github.com/mattn)
 * [mruby-cfunc](https://github.com/mobiruby/mruby-cfunc) libffi binding by [masuidrive](https://github.com/masuidrive)
