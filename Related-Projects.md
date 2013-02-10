@@ -48,6 +48,7 @@
 * [mruby-Wiring](https://github.com/akiray03/mruby-Wiring) Binding for Wiring function of the Raspberry Pi by [akiray03](https://github.com/akiray03)
 * [mruby-eject](https://github.com/mattn/mruby-eject) Eject CD-ROM by [mattn](https://github.com/mattn)
 * [mruby-rpm-spec](https://github.com/iij/mruby-rpm-spec) Linux RPM spec file by [iij](https://github.com/iij)
+* [mruby-arduino](https://github.com/kyab/mruby-arduino) Binding for Arduino environment by [kyab](https://github.com/kyab)
 
 ## Language Bindings
 
