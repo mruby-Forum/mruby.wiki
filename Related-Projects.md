@@ -19,7 +19,7 @@
 * [mruby-httprequest](https://github.com/matsumoto-r/mruby-httprequest) simple http request using [mruby-http](https://github.com/mattn/mruby-http) by [matsumoto_r](https://github.com/matsumoto-r)
 * [mruby-iconv](https://github.com/mattn/mruby-iconv) libiconv interface by [mattn](https://github.com/mattn)
 * [mruby-json](https://github.com/mattn/mruby-json) JSON encoder/decoder using [parson](https://github.com/kgabis/parson) by [mattn](https://github.com/mattn)
-* [mruby-markdown](https://github.com/matsumoto-r/mruby-markdown) mruby html generater from markdown by [matsumoto_r](https://github.com/matsumoto-r)
+* [mruby-discount](https://github.com/matsumoto-r/mruby-discount) mruby html generater from markdown by [matsumoto_r](https://github.com/matsumoto-r)
 * [mruby-md5](https://github.com/mattn/mruby-md5) MD5 digest function by [mattn](https://github.com/mattn)
 * [mruby-msagent](https://github.com/mattn/mruby-msagent) Microsoft Agent by [mattn](https://github.com/mattn)
 * [mruby-mtest](https://github.com/iij/mruby-mtest) Minimum Test Framework by [iij](https://github.com/iij)
