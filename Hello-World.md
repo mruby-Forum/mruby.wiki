@@ -18,7 +18,7 @@ int main(void)
 ```
 compile & link
 ```
-$ gcc -Iinclude hello.c lib/libmruby.a -lm -o hello.out
+$ gcc -Iinclude hello.c build/host/lib/libmruby.a -lm -o hello.out
 ```
 execution
 ```
