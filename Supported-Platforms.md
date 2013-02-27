@@ -2,91 +2,16 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 
 **Note**: this is not an exhaustive list: if your preferred system is missing in the table, add it!
 
-<table>
-  <tr>
-    <th>SHA</th><th>OS</th><th>CPU</th><th>Toolchain</th><th>Compiles</th>
-  </tr>
-
-  <tr>
-  <td>cb8b4691</td>
-  <td>Apple OS X 10.7</td>
-  <td>Unknown</td>
-  <td>Xcode 4.3</td>
-  <td>YES</td>
-  </tr>
-
-  <tr>
-  <td>cb8b4691</td>
-  <td>Apple OS X 10.8</td>
-  <td>Unknown</td>
-  <td>Xcode 4.4</td>
-  <td>YES</td>
-  </tr>
-
-  <tr>
-  <td>cb8b4691</td>
-  <td>Debian Linux 6.0.3</td>
-  <td>Unknown</td>
-  <td>GCC 4.5</td>
-  <td>YES</td>
-  </tr>
-
-  <tr>
-  <td>cb8b4691</td>
-  <td>Ubuntu Linux 12.04</td>
-  <td>Unknown</td>
-  <td>GCC 4.5</td>
-  <td>YES</td>
-
-  <tr>
-  <td>cb8b4691</td>
-  <td>Ubuntu Linux 12.04</td>
-  <td>Unknown</td>
-  <td>GCC 4.6.3</td>
-  <td>YES</td>
-  </tr>
-
-  <tr>
-  <td>4c01f002</td>
-  <td>Archlinux</td>
-  <td>Unknown</td>
-  <td>GCC 4.7.0</td>
-  <td>YES</td>
-  </tr>
-
-  <tr>
-  <td>59da9f6</td>
-  <td>FreeBSD 9.0-STABLE</td>
-  <td>Unknown</td>
-  <td>GCC 4.2.1</td>
-  <td>YES</td>
-  </tr>
-  <tr>
-  <td>59da9f6</td>
-  <td>FreeBSD 9.0-STABLE</td>
-  <td>Unknown</td>
-  <td>Clang 3.0</td>
-  <td>YES</td>
-  </tr>
-  <tr>
-  <td>unknown</td>
-  <td>Win7</td>
-  <td>Unknown</td>
-  <td>MinGW64</td>
-  <td>YES</td>
-  </tr>
-  <tr>
-  <td>3e1dd77b</td>
-  <td>OpenSUSE 12.2</td>
-  <td>Intel i5-2410</td>
-  <td>GCC 4.7</td>
-  <td>YES</td>
-  </tr>
-  <tr>
-  <td>3e1dd77b</td>
-  <td>OpenSUSE 12.2</td>
-  <td>Intel i5-2410</td>
-  <td>Solaris Studio 12.3</td>
-  <td>NO</td>
-  </tr>
-</table>
+|SHA      |OS                 |CPU          |Toolchain          |Compiles|
+|---------|-------------------|-------------|-------------------|--------|
+|cb8b4691 |Apple OS X 10.7    |Unknown      |Xcode 4.3          |YES     |
+|cb8b4691 |Apple OS X 10.8    |Unknown      |Xcode 4.4          |YES     |
+|cb8b4691 |Debian Linux 6.0.3 |Unknown      |GCC 4.5            |YES     |
+|cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.5            |YES     |
+|cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.6.3          |YES     |
+|4c01f002 |Archlinux          |Unknown      |GCC 4.7.0          |YES     |
+|59da9f6  |FreeBSD 9.0-STABLE |Unknown      |GCC 4.2.1          |YES     |
+|59da9f6  |FreeBSD 9.0-STABLE |Unknown      |Clang 3.0          |YES     |
+|unknown  |Win7               |Unknown      |MinGW64            |YES     |
+|3e1dd77b |OpenSUSE 12.2      |Intel i5-2410|GCC 4.7            |YES     |
+|3e1dd77b |OpenSUSE 12.2      |Intel i5-2410|Solaris Studio 12.3|NO      |
