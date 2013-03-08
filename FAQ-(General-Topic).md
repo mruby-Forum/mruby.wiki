@@ -9,6 +9,7 @@
 Some reports available.
 
 * "Em"beddable.
+* "M"inimal implementation
 * Considerable active committers have "M" as their name initials, somehow.
 * "M"atz.
 
