@@ -33,3 +33,8 @@ I recommend compatible boards if your wish is using Arduino shields.
 
 ## MIPS bare metals
 (To be written)
+
+
+# How to find out release version?
+
+mruby has been not yet released.  You can get latest revision of mruby from github https://github.com/mruby/mruby
