@@ -8,11 +8,11 @@
 
 Some reports available.
 
-* "Em"beddable.
-* "M"inimal implementation
+* **Em**beddable.
+* **M**inimal implementation
 * Considerable active committers have "M" as their name initials, somehow.
 * Some major committers have **M**atsumoto as their family name, somehow. (They are not relatives)
-* "M"atz.
+* **M**atz.
 
 # Can I run mruby on my target?
 
