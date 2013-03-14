@@ -2,8 +2,15 @@
 
 ## Why don't you add ```_t``` suffix to typedef-ed symbols?
 
-```_t``` suffix is reserved by POSIX.
+There are some reasons.
+
+* ```_t``` suffix is reserved by POSIX.
 Even though We don't express to support POSIX, we can't ignore it.
+
+* We have already defined some types with no ```_t``` suffix like mrb_int.
+We want to keep naming consistency.
+
+* Matz don't like ```_t``` suffix. :-p
 
 ## I found a symbol without ```mrb_```/```MRB_``` prefix in the header file.
 
