@@ -15,7 +15,7 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 |unknown  |Win7               |Unknown      |MinGW64            |YES     |
 |3e1dd77b |OpenSUSE 12.2      |Intel i5-2410|GCC 4.7            |YES     |
 |3e1dd77b |OpenSUSE 12.2      |Intel i5-2410|Solaris Studio 12.3|NO      |
-|75dd4a5a |Win XP / Cygwin    |Q6600        |GCC + Android NDK  |YES     |
+|75dd4a5a |Win XP / Cygwin    |Q6600        |GCC 4.5.3   |YES     |
 
 ## Building on Cygwin ## 
 Building on Cygwin is not well supported, because of the way paths are treated (slash vs. backslash, /cygdrive/c/ vs. C:\, etc.) However, some users successfully built under Cygwin.
