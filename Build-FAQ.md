@@ -11,3 +11,13 @@ This issue is reported by [mruby/mruby#793](https://github.com/mruby/mruby/issue
 
 Maybe dependencies are corrupt. type ```./minirake clean```.
 Or ```git clean -xdf``` also effective.
+
+## I can't build with Android-NDK on Cygwin.
+
+Building on Cygwin is not well supported, because of the way paths are treated (slash vs. backslash, /cygdrive/c/ vs. C:\, etc.) However, some users successfully built under Cygwin.
+
+The key is to set up the NDK environment like so:
+
+```export ANDROID_STANDALONE_TOOLCHAIN=\`cygpath -w /tmp/android-14-toolchain\```
+
+After this, it should build if you run `make`.
