@@ -14,4 +14,4 @@ See https://github.com/matsumoto-r/mruby-sleep
 
 ### Random class
 
-https://github.com/matsumoto-r/mruby-random
+See https://github.com/matsumoto-r/mruby-random
