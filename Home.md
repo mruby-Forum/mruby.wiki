@@ -32,3 +32,4 @@ The list of platforms/toolchains on which mruby is **known** to compile (or not)
 * [[Build-FAQ]]
 * [[FAQ-(Coding-Style)]]
 * [[mrbgems-FAQ]]
+* [[scripting-FAQ]]
