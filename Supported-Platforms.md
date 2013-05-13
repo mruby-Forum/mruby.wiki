@@ -23,5 +23,6 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 ## Freestanding / Semi-hosted environments
 
 |SHA      |Target board       |CPU          |Toolchain          |Compiles|
+|---------|-------------------|-------------|-------------------|--------|
 |         |GR-SAKURA          |RX62N        |GNU                |        |
 
