@@ -71,6 +71,7 @@
 * [mysql-mruby](https://github.com/mattn/mysql-mruby) embeded mruby into mysql by [mattn](https://github.com/mattn)
 * [sqlite3-mruby](https://github.com/spiritloose/sqlite3ext-mruby) embeded mruby into sqlite3 by [spiritloose](https://github.com/spiritloose)
 * [vim/if_mruby](https://groups.google.com/d/topic/vim_dev/HSLOZYvPtbM/discussion) embeded mruby into vim by [mattn](https://github.com/mattn)
+* [ab/ab-mruby](https://github.com/matsumoto-r/ab-mruby.git) embeded mruby into ab by [matsumoto_r](https://github.com/matsumoto_r)
 
 ## Hacks
 
