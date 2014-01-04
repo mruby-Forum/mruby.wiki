@@ -19,6 +19,7 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 |3e1dd77b |OpenSUSE 12.2      |Intel i5-2410|GCC 4.7            |YES     |
 |3e1dd77b |OpenSUSE 12.2      |Intel i5-2410|Solaris Studio 12.3|NO      |
 |75dd4a5a |Win XP / Cygwin    |Q6600        |GCC 4.5.3   |YES     |
+|unknown  |Win8               |Intel i7-K875|Visual Studio 2013 |YES     |
 
 ## Freestanding / Semi-hosted environments
 
