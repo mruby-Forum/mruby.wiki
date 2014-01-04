@@ -9,6 +9,7 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 |605035bc |Apple OS X 10.6.8  |Core2Duo 2.8GHz|Xcode 3.2.6      |YES     |
 |cb8b4691 |Apple OS X 10.7    |Unknown      |Xcode 4.3          |YES     |
 |cb8b4691 |Apple OS X 10.8    |Unknown      |Xcode 4.4          |YES     |
+|dc27c2be |Apple OS X 10.9.1  |Intel i7-2635QM|Xcode 5.0          |YES     |
 |cb8b4691 |Debian Linux 6.0.3 |Unknown      |GCC 4.5            |YES     |
 |cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.5            |YES     |
 |cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.6.3          |YES     |
