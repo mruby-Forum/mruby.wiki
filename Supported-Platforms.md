@@ -10,15 +10,15 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 |cb8b4691 |Apple OS X 10.7    |Unknown      |Xcode 4.3          |YES     |
 |cb8b4691 |Apple OS X 10.8    |Unknown      |Xcode 4.4          |YES     |
 |dc27c2be |Apple OS X 10.9.1  |Intel i7-2635QM|Xcode 5.0          |YES     |
-|cb8b4691 |Debian Linux 6.0.3 |Unknown      |GCC 4.5            |YES     |
-|cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.5            |YES     |
-|cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.6.3          |YES     |
 |4c01f002 |Archlinux          |Unknown      |GCC 4.7.0          |YES     |
+|cb8b4691 |Debian Linux 6.0.3 |Unknown      |GCC 4.5            |YES     |
 |59da9f6  |FreeBSD 9.0-STABLE |Unknown      |GCC 4.2.1          |YES     |
 |59da9f6  |FreeBSD 9.0-STABLE |Unknown      |Clang 3.0          |YES     |
-|unknown  |Win7               |Unknown      |MinGW64            |YES     |
 |3e1dd77b |OpenSUSE 12.2      |Intel i5-2410|GCC 4.7            |YES     |
 |3e1dd77b |OpenSUSE 12.2      |Intel i5-2410|Solaris Studio 12.3|NO      |
+|cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.5            |YES     |
+|cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.6.3          |YES     |
+|unknown  |Win7               |Unknown      |MinGW64            |YES     |
 |75dd4a5a |Win XP / Cygwin    |Q6600        |GCC 4.5.3   |YES     |
 |unknown  |Win8               |Intel i7-K875|Visual Studio 2013 |YES     |
 
