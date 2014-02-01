@@ -34,6 +34,8 @@ In 2014-01-31, mruby Forum has reelased stable version(v1.0.0) of mruby.
 
 Mruby Forum is a non-profit organization to maintain, educate and promote mruby. (http://forum.mruby.org/)
 
+* [[Unofficial-translation-of-download-page-(stable-v1.0.0)]]
+
 ## FAQ
 
 * [[FAQ-(General-Topic)]]
