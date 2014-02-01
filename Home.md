@@ -26,6 +26,14 @@ the Ministry of Economy, Trade and Industry of Japan.
 
 The list of platforms/toolchains on which mruby is **known** to compile (or not) is available [here](wiki/Supported-Platforms).
 
+## Stable versions
+
+In 2014-01-31, mruby Forum has reelased stable version(v1.0.0) of mruby.
+
+* Official Repository: https://github.com/mruby-Forum/mruby
+
+Mruby Forum is a non-profit organization to maintain, educate and promote mruby. (http://forum.mruby.org/)
+
 ## FAQ
 
 * [[FAQ-(General-Topic)]]
