@@ -90,7 +90,7 @@ Vote:
 * [bmsatierf](http://github.com/bmsatierf)
 * [mh61503891](https://github.com/mh61503891)
 * [andrewhavens](https://github.com/andrewhavens)
-* [beoran](https://github.com/beoran)
+
 
 ***
 
@@ -103,6 +103,7 @@ Vote:
 * [h2so5](http://github.com/h2so5)
 * [soimort](https://github.com/soimort)
 * [mikestok](https://github.com/mikestok)
+* [beoran](https://github.com/beoran)
 
 ***
 
