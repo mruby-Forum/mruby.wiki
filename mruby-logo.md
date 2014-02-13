@@ -93,7 +93,7 @@ Vote:
 
 Vote:
 * [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
-
+* (http://github.com/tallakt)
 ***
 
 ### SMD 1
