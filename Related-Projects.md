@@ -19,6 +19,7 @@
 * [mruby-errno](https://github.com/iij/mruby-errno) Errno module by [iij](https://github.com/iij)
 * [mruby-gntp](https://github.com/mattn/mruby-gntp) Growl Notification Transfer Protocol by [mattn](https://github.com/mattn)
 * [mruby-growthforecast](https://github.com/matsumoto-r/mruby-growthforecast) [GrowthForecast](http://kazeburo.github.com/GrowthForecast/) client using [mruby-httprequest](https://github.com/matsumoto-r/mruby-httprequest) by [matsumoto_r](https://github.com/matsumoto-r)
+* [mruby-hs-regexp] (https://github.com/masamitsu-murase/mruby-hs-regexp) Regexp implementation(use  Henry Spencer's Regular Expression) by [masamitsu-murase](https://github.com/masamitsu-murase)
 * [mruby-http](https://github.com/mattn/mruby-http) Binding for [http-parser](https://github.com/joyent/http-parser) by [mattn](https://github.com/mattn)
 * [mruby-http2](https://github.com/matsumoto-r/mruby-http2) HTTP/2.0 for mruby by [matsumoto_r](https://github.com/matsumoto-r)
 * [mruby-httprequest](https://github.com/matsumoto-r/mruby-httprequest) simple http request using [mruby-http](https://github.com/mattn/mruby-http) by [matsumoto_r](https://github.com/matsumoto-r)
