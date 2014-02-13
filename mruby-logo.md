@@ -96,6 +96,7 @@ Vote:
 
 Vote:
 * [tallakt](http://github.com/tallakt)
+* [h2so5](http://github.com/h2so5)
 
 ***
 
