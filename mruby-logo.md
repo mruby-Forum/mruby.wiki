@@ -11,7 +11,7 @@ These are the candidates. Provided by [h2so5](http://github.com/h2so5). Just add
 ![](http://blog.mruby.sh/logo/block1.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -20,7 +20,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/block2.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [bovi](http://github.com/bovi)
 
 ***
 
@@ -29,7 +29,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/block3.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -38,7 +38,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/block4.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -47,7 +47,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/block5.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -56,7 +56,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/stone1.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -65,7 +65,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/c1.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -74,7 +74,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/c2.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -83,7 +83,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/c3.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -92,7 +92,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/c4.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -101,7 +101,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/smd1.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -110,7 +110,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/smd2.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -119,7 +119,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/smd3.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -128,7 +128,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/puzzle1.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 
 ***
 
@@ -137,4 +137,4 @@ Vote:
 ![](http://blog.mruby.sh/logo/puzzle2.png)
 
 Vote:
-* [DUMMY](http://github.com/dummy)
+* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
