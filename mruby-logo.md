@@ -104,7 +104,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/smd1.png)
 
 Vote:
-* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
+* [schmurfy](http://github.com/schmurfy)
 
 ***
 
