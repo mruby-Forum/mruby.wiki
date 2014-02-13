@@ -22,6 +22,7 @@ Vote:
 Vote:
 * [bovi](http://github.com/bovi)
 * [badboy](https://github.com/badboy)
+* [badboy](https://github.com/matsumoto-r)
 
 ***
 
