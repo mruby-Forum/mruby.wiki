@@ -4,7 +4,7 @@ We are searching for an mruby logo! [Issue 998](https://github.com/mruby/mruby/i
 
 ## Candidates
 
-These are the candidates. Provided by [h2so5](http://github.com/h2so5)
+These are the candidates. Provided by [h2so5](http://github.com/h2so5). Just add your github name below the logo you like best. Or add another logo you like to the page.
 
 ### Block 1
 
