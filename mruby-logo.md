@@ -1,5 +1,6 @@
 # Logo competition
 
+We are searching for an mruby logo! [Issue 998](https://github.com/mruby/mruby/issues/998)
 
 ## Candidates
 
@@ -131,7 +132,7 @@ Vote:
 
 ***
 
-### Puzzle 1
+### Puzzle 2
 
 ![](http://blog.mruby.sh/logo/puzzle2.png)
 
