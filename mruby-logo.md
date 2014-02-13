@@ -104,6 +104,7 @@ Vote:
 * [soimort](https://github.com/soimort)
 * [mikestok](https://github.com/mikestok)
 * [beoran](https://github.com/beoran)
+* [mihi314](https://github.com/mihi314)
 
 ***
 
