@@ -94,8 +94,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/c4.png)
 
 Vote:
-* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
-* (http://github.com/tallakt)
+* [tallakt](http://github.com/tallakt)
 
 ***
 
