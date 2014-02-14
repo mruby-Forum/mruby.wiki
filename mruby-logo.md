@@ -112,6 +112,7 @@ Vote:
 * [beoran](https://github.com/beoran)
 * [mihi314](https://github.com/mihi314)
 * [carsonmcdonald](https://github.com/carsonmcdonald)
+* [x3qt](https://github.com/x3qt)
 
 ***
 
