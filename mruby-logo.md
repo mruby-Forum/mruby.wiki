@@ -27,7 +27,7 @@ Vote:
 * [agarie](https://github.com/agarie)
 * [tsahara](https://github.com/tsahara)
 * [mattn](https://github.com/mattn) :+1:
-
+* [takahashim](https://github.com/takahashim)
 
 ***
 
