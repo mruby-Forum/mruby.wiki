@@ -93,6 +93,7 @@ Vote:
 * [bmsatierf](http://github.com/bmsatierf)
 * [mh61503891](https://github.com/mh61503891)
 * [andrewhavens](https://github.com/andrewhavens)
+* [alepore](https://github.com/alepore)
 
 
 ***
