@@ -26,6 +26,8 @@ Vote:
 * [scalone](https://github.com/scalone)
 * [agarie](https://github.com/agarie)
 * [tsahara](https://github.com/tsahara)
+* [mattn](https://github.com/mattn) :+1:
+
 
 ***
 
