@@ -30,6 +30,7 @@ Vote:
 * [takahashim](https://github.com/takahashim)
 * [kyab](https://github.com/kyab)
 * [fleurer](https://github.com/fleurer)
+* [NotMoon](https://github.com/NotMoon)
 
 ***
 
