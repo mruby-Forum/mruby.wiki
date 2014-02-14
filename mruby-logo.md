@@ -28,7 +28,7 @@ Vote:
 * [tsahara](https://github.com/tsahara)
 * [mattn](https://github.com/mattn) :+1:
 * [takahashim](https://github.com/takahashim)
-
+* [kyab](https://github.com/kyab)
 ***
 
 ### Block 3
