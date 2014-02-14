@@ -57,7 +57,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/block5.png)
 
 Vote:
-* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
+* [beakr :tada:](http://github.com/beakr)
 
 ***
 
