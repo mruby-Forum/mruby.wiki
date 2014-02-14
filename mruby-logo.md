@@ -108,6 +108,7 @@ Vote:
 * [mikestok](https://github.com/mikestok)
 * [beoran](https://github.com/beoran)
 * [mihi314](https://github.com/mihi314)
+* [carsonmcdonald](https://github.com/carsonmcdonald)
 
 ***
 
