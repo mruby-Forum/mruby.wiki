@@ -32,6 +32,7 @@ Vote:
 * [fleurer](https://github.com/fleurer)
 * [NotMoon](https://github.com/NotMoon)
 * [ongaeshi](https://github.com/ongaeshi)
+* [akiray03](https://github.com/akiray03)
 
 ***
 
