@@ -31,6 +31,7 @@ Vote:
 * [kyab](https://github.com/kyab)
 * [fleurer](https://github.com/fleurer)
 * [NotMoon](https://github.com/NotMoon)
+* [ongaeshi](https://github.com/ongaeshi)
 
 ***
 
