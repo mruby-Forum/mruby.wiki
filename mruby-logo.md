@@ -134,7 +134,6 @@ Vote:
 ![](http://blog.mruby.sh/logo/smd2.png)
 
 Vote:
-* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
 * [yasuhiroyoshida](https://github.com/yasuhiroyoshida)
 
 ***
