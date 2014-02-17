@@ -119,6 +119,7 @@ Vote:
 * [x3qt](https://github.com/x3qt)
 * [sferik](https://github.com/sferik) :gem:
 * [miloshadzic](https://github.com/miloshadzic)
+* [metaskills](https://github.com/metaskills)
 
 ***
 
