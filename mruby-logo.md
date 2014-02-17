@@ -51,7 +51,7 @@ Vote:
 ![](http://blog.mruby.sh/logo/block4.png)
 
 Vote:
-* [TEMPLATE](http://github.com/TEMPLATE_REPLACE_WITH_USERNAME)
+* [faun](http://github.com/faun)
 
 ***
 
