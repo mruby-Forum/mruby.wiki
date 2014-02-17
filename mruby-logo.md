@@ -117,6 +117,7 @@ Vote:
 * [mihi314](https://github.com/mihi314)
 * [carsonmcdonald](https://github.com/carsonmcdonald)
 * [x3qt](https://github.com/x3qt)
+* [sferik](https://github.com/sferik) :gem:
 
 ***
 
