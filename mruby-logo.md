@@ -2,7 +2,7 @@
 
 We are searching for an mruby logo! [Issue 998](https://github.com/mruby/mruby/issues/998)
 
-**NOTE** Vote time was finished
+**NOTE** Vote time was [finished](https://github.com/mruby/mruby/issues/998#issuecomment-35235937)
 
 ## Candidates
 
