@@ -124,6 +124,7 @@ Vote:
 * [scottjacobsen](https://github.com/scottjacobsen)
 * [plukevdh](https://github.com/plukevdh)
 * [DAddYE](https://github.com/daddye)
+* [tadast](https://github.com/tadast)
 
 ***
 
