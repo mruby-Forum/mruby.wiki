@@ -22,3 +22,15 @@ Aliasing global variables using alias statement is out of ISO scope.
 it's mruby limitation.
 
 See also [mruby/issues#1154](https://github.com/mruby/mruby/issues/1154).
+
+## Division by zero does not raise error.
+```
+> 1 / 0
+ => inf
+> 1 % 0
+ => NaN
+> 0 / 0
+ => NaN
+```
+This behavior is an ISO incompatible feature. See
+[mruby/pull#492](https://github.com/mruby/mruby/pull/492) and [mruby/pull#1907](https://github.com/mruby/mruby/pull/1907) .
