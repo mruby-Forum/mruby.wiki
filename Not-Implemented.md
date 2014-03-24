@@ -1,4 +1,4 @@
-Vote up!
+Vote up to request for implements!
 
 * String::ord
 
