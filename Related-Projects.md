@@ -62,6 +62,10 @@
 * [mruby-zabbix](https://github.com/matsumoto-r/mruby-zabbix) zabbix 2.0 API client using [mruby-httprequest](https://github.com/matsumoto-r/mruby-httprequest) and [mruby-json](https://github.com/mattn/mruby-json) by [matsumoto_r](https://github.com/matsumoto-r)
 * [mruby-zlib](https://github.com/viking/mruby-zlib) zlib support by [viking](https://github.com/viking)
 
+## HTTP/2 Web Server
+
+* [Trusterd - HTTP/2 Web Server scripting with mruby](http://matsumoto-r.github.io/trusterd/) by [matsumoto_r](https://github.com/matsumoto-r)
+
 ## Web Server Extensions Interfaces
 
 * [mod_mruby](https://github.com/matsumoto-r/mod_mruby) Apache module like mod_lua by [matsumoto_r](https://github.com/matsumoto-r)
