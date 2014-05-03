@@ -1,27 +1,28 @@
+## Source Code
 ```c
-#include <stdlib.h>
 #include <stdio.h>
-
-/* Include the mruby header */
 #include <mruby.h>
 #include <mruby/compile.h>
 
-int main(void)
+int
+main(void)
 {
   mrb_state *mrb = mrb_open();
-  char code[] = "p 'hello world!'";
-  printf("Executing Ruby code from C!\n");
-
-  mrb_load_string(mrb, code);
+  if (!mrb) { /* handle error */ }
+  puts("Executing Ruby code from C!");
+  mrb_load_string(mrb, "p 'hello world!'");
+  mrb_close(mrb);
   return 0;
 }
 ```
-compile & link
-```
+
+## Compile & Link
+```bash
 $ gcc -Iinclude hello.c build/host/lib/libmruby.a -lm -o hello.out
 ```
-execution
-```
+
+## Execution
+```bash
 $ ./hello.out
 Executing Ruby code from C!
 "hello world!"
