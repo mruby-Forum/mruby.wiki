@@ -21,9 +21,10 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 |cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.5            |YES     |
 |cb8b4691 |Ubuntu Linux 12.04 |Unknown      |GCC 4.6.3          |YES     |
 |unknown  |Win7               |Unknown      |MinGW64            |YES     |
-|75dd4a5a |Win XP / Cygwin    |Q6600        |GCC 4.5.3   |YES     |
+|75dd4a5a |Win XP / Cygwin    |Q6600        |GCC 4.5.3          |YES     |
 |unknown  |Win8               |Intel i7-K875|Visual Studio 2013 |YES     |
 |unknown  |Win7               |Pentium E2160|Visual Studio 2013 |YES     |
+|b4cc962c |Ubuntu Linux 14.04 |Intel i3     |GCC      4.6.4     |YES     |
 
 ## Freestanding / Semi-hosted environments
 
