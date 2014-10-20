@@ -26,6 +26,7 @@ Currently, mruby compiles and runs under the platforms reported hereafter.
 |unknown  |Win7               |Pentium E2160|Visual Studio 2013 |YES     |
 |b4cc962c |Ubuntu Linux 14.04 |Intel i3     |GCC 4.6.4          |YES     |
 |4fd28def |Debian Jessie      |armv7l       |GCC 4.9.1          |YES     |
+|69ba4f0e |Debian Jessie      |mipsel       |GCC 4.9.1          |YES     |
 
 ## Freestanding / Semi-hosted environments
 
