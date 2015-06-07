@@ -45,6 +45,7 @@
 * [iij/mruby-require](https://github.com/iij/mruby-require) require implementation without dynamically linked library support, by [iij](https://github.com/iij)
 * [mattn/mruby-require](https://github.com/mattn/mruby-require) require implementation for the platforms support dlopen or LoadLibrary, by [mattn](https://github.com/mattn)
 * [mruby-sandbox] (https://github.com/mattn/mruby-sandbox) Provide sandbox eval by [mattn](https://github.com/mattn)
+* [mruby-sdl2](https://github.com/Mav7/mruby-sdl2) by [Mav7](https://github.com/Mav7)
 * [mruby-sha1](https://github.com/mattn/mruby-sha1) SHA1 digest function by [mattn](https://github.com/mattn)
 * [mruby-simple-random](https://github.com/iij/mruby-simple-random) simple pseudo-random number generator using random(3) [iij](https://github.com/iij)
 * [mruby-simplehttp](https://github.com/matsumoto-r/mruby-simplehttp) simple http client using [mruby-uv](https://github.com/mattn/mruby-uv) by [matsumoto_r](https://github.com/matsumoto-r)
@@ -62,7 +63,6 @@
 * [mruby-vs2010-regexp](https://github.com/mattn/mruby-vs2010-regexp) random implementation like VS2010 by [mattn](https://github.com/mattn)
 * [mruby-zabbix](https://github.com/matsumoto-r/mruby-zabbix) zabbix 2.0 API client using [mruby-httprequest](https://github.com/matsumoto-r/mruby-httprequest) and [mruby-json](https://github.com/mattn/mruby-json) by [matsumoto_r](https://github.com/matsumoto-r)
 * [mruby-zlib](https://github.com/viking/mruby-zlib) zlib support by [viking](https://github.com/viking)
-* [mruby-sdl2](https://github.com/Mav7/mruby-sdl2) by [Mav7](https://github.com/Mav7)
 
 ## HTTP/2 Web Server
 
