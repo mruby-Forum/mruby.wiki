@@ -62,6 +62,7 @@
 * [mruby-vs2010-regexp](https://github.com/mattn/mruby-vs2010-regexp) random implementation like VS2010 by [mattn](https://github.com/mattn)
 * [mruby-zabbix](https://github.com/matsumoto-r/mruby-zabbix) zabbix 2.0 API client using [mruby-httprequest](https://github.com/matsumoto-r/mruby-httprequest) and [mruby-json](https://github.com/mattn/mruby-json) by [matsumoto_r](https://github.com/matsumoto-r)
 * [mruby-zlib](https://github.com/viking/mruby-zlib) zlib support by [viking](https://github.com/viking)
+* [mruby-sdl2](https://github.com/Mav7/mruby-sdl2) by [Mav7](https://github.com/Mav7)
 
 ## HTTP/2 Web Server
 
